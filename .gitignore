@@ -1,0 +1,10 @@
+android/build/
+android/keys/
+android/qa/
+android/build.local.json
+android/app/src/main/assets/
+android/app/src/main/res/drawable-nodpi/green_clover_character.png
+android/app/src/main/res/drawable-v26/ic_foreground.xml
+card-lounge/
+dist/
+*.log

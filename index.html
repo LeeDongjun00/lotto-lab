@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#174f3a">
+  <meta name="description" content="나만의 작은 행운 연구실. 생생한 로또 추첨과 역대 당첨번호, 재미있는 숫자 통계를 만나보세요.">
+  <title>행운 연구소</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect rx='18' width='64' height='64' fill='%23174f3a'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-size='48'%3E🍀%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/readability.css">
+  <link rel="stylesheet" href="/enhancements.css">
+  <link rel="stylesheet" href="/spots.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <aside class="sidebar">
+    <a class="brand" href="#draw"><span class="brand-symbol">✣</span><span>행운 <span class="brand-light">연구소</span><small>작은 설렘을 연구하는 곳</small></span></a>
+    <span class="nav-caption">MY LUCKY SPACE</span>
+    <nav aria-label="메인 메뉴">
+      <a href="#draw" data-page="draw"><span data-icon="sparkles"></span>행운번호 뽑기</a>
+      <a href="#history" data-page="history"><span data-icon="archive"></span>역대 당첨번호</a>
+      <a href="#stats" data-page="stats"><span data-icon="chart"></span>번호 통계</a>
+      <a href="#spots" data-page="spots"><span data-icon="map"></span>전국 명소</a>
+      <a href="#saved" data-page="saved"><span data-icon="bookmark"></span>내가 모은 행운<span id="saved-count" class="count-tag">0</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="little-note"><span>✳</span><h3>이번 주도, 좋은 예감.</h3><p>당첨보다 즐거운 건<br>기다리는 작은 설렘이니까요.</p><span class="note-doodle">good luck!</span></div>
+      <button class="sidebar-add" data-action="add"><span data-icon="plus"></span>새로운 당첨번호 추가</button>
+      <div class="profile"><span class="avatar">L</span><span><b>행운 수집가</b><small>나만의 로또 취미 생활</small></span><span class="profile-flower">✳</span></div>
+    </div>
+  </aside>
+  <div class="workspace">
+    <section id="loyal-banner" hidden class="loyal-banner" aria-label="한결같은 행운의 번호"></section>
+    <main id="main"></main>
+    <footer><span>행운 연구소 <span class="footer-dot">·</span> 일상에 작은 설렘 한 스푼</span><span>모든 조합의 당첨 확률은 같아요. 가벼운 마음으로 즐겨요. <span>☘</span></span></footer>
+  </div>
+  <dialog id="add-dialog" aria-labelledby="add-title">
+    <form id="add-form">
+      <div class="dialog-heading"><span class="eyebrow">GROW YOUR ARCHIVE</span><button type="button" class="icon-button" data-action="close-dialog" aria-label="닫기">×</button></div>
+      <h2 id="add-title">새로운 당첨번호 기록</h2><p class="muted">매주 쌓이는 숫자가 나만의 연구 자료가 돼요.</p>
+      <input id="draw-screenshot" type="file" accept="image/*" hidden>
+      <button type="button" id="pick-draw-screenshot" class="secondary-button">스크린샷에서 불러오기</button>
+      <p id="draw-screenshot-status" role="status"></p>
+      <div class="form-row"><label>회차<input name="round" type="number" min="1" required></label><label>추첨일<input name="date" type="date" required></label></div>
+      <label>당첨번호 6개 <small>쉼표 또는 공백으로 구분해 주세요</small><input name="numbers" placeholder="예: 3, 12, 18, 27, 34, 42" required autocomplete="off"></label>
+      <label>보너스 번호<input name="bonus" type="number" min="1" max="45" required></label>
+      <p id="form-error" class="form-error" role="alert"></p>
+      <button type="submit" class="primary-button">당첨번호 기록하기</button><p class="form-footnote">직접 추가한 기록은 이 브라우저에 저장됩니다.</p>
+    </form>
+  </dialog>
+  <dialog id="loyal-dialog" aria-labelledby="loyal-title">
+    <form id="loyal-form">
+      <div class="dialog-heading"><span class="eyebrow">ALWAYS MY SIX</span><button type="button" class="icon-button" data-action="loyal-close" aria-label="고정 번호 등록창 닫기">×</button></div>
+      <h2 id="loyal-title">한결같은 행운의 번호</h2>
+      <p class="muted">매주 같은 마음으로, 오래 곁에 둘 나의 번호.<br>1~45 중 서로 다른 숫자 여섯 개를 골라주세요.</p>
+      <div class="loyal-inputs">
+        <input name="pick1" aria-label="고정 번호 1" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" required autocomplete="off" placeholder="01">
+        <input name="pick2" aria-label="고정 번호 2" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" required autocomplete="off" placeholder="02">
+        <input name="pick3" aria-label="고정 번호 3" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" required autocomplete="off" placeholder="03">
+        <input name="pick4" aria-label="고정 번호 4" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" required autocomplete="off" placeholder="04">
+        <input name="pick5" aria-label="고정 번호 5" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" required autocomplete="off" placeholder="05">
+        <input name="pick6" aria-label="고정 번호 6" type="text" inputmode="numeric" pattern="[0-9]{1,2}" maxlength="2" required autocomplete="off" placeholder="06">
+      </div>
+      <div id="loyal-preview" class="loyal-preview" aria-label="등록할 고정 번호 미리보기"></div>
+      <p id="loyal-error" class="form-error" role="alert"></p>
+      <button type="submit" class="primary-button">한결같은 행운의 번호 저장</button>
+      <button type="button" id="loyal-clear" class="loyal-clear" data-action="loyal-clear" hidden>등록 해제</button>
+      <p class="form-footnote">기기에 보관되며 언제든 바꿀 수 있어요.</p>
+    </form>
+  </dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
