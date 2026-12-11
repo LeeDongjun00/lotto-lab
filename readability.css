@@ -1,0 +1,55 @@
+:root{font-size:16px}
+nav a{font-size:14px}
+.page-heading p,.draw-intro p,.draw-page .draw-intro p,.draw-explanation p,.empty-state p{font-size:14px}
+.page-heading p{max-width:620px}
+.eyebrow,.draw-intro .eyebrow,.draw-page .draw-intro .eyebrow,.nav-caption,.pill,.hobby-badge{font-size:10px}
+.topbar,.topbar-right,.data-badge,.brand small,.profile small,.little-note p,.sidebar-add,.draw-tip,.draw-page .draw-tip,.draw-status,.draw-page .draw-status,.sound-button,.latest-round>span,.latest-footer,.panel-description,.panel-link,.section-heading p,.text-link,.recent-date,.recent-card-bottom,.bottom-note b,.bottom-note p,.bottom-note button,.source-note,.stats-toolbar,.sort-label,.stats-toolbar label,.stat-tile>span,.stat-tile small,.frequency-line>span,.saved-card>p,.saved-actions button,.form-footnote,.gentle-note{font-size:12px}
+.draw-tip{max-width:260px;line-height:1.8}
+.draw-mode button,.draw-page .draw-mode button{font-size:12px;padding:9px 10px}
+.draw-mode{flex-wrap:wrap;max-width:100%;justify-content:center}
+.draw-intro h2{white-space:normal}
+.draw-content{grid-template-columns:1.1fr 1fr;padding-top:22px;padding-bottom:15px;gap:5px}
+.draw-console .primary-button,.primary-button,.result-actions button{font-size:14px}
+.panel h2,.little-note h3,.recent-card b,.profile b,.section-heading h2{font-size:14px}
+.latest-footer{gap:10px;flex-wrap:wrap;line-height:1.6}
+.hot-row>b{font-size:13px;width:48px}
+.hot-row small,.hot-row .rank,.panel-link,.outline-tag,.soft-tag,.recent-label,.manual-label{font-size:11px}
+.hot-row .ball{width:28px;height:28px;font-size:11px}
+.recent-card>div:first-child{flex-wrap:wrap}
+.recent-date{font-size:11px}
+.recent-card-bottom{font-size:12px}
+.recent-card{padding:18px}
+.bottom-note{gap:12px}
+.bottom-note p{line-height:1.8}
+th,td,.table-toolbar input,.secondary-button,.frequency-line b,.stat-frequency .ball,.saved-actions button,form label,form input::placeholder,form label small{font-size:14px}
+th,.table-hint,.load-row .muted,.table-toolbar input::placeholder,.ratio-pill,.stat-tile small,.frequency-line small{font-size:12px}
+.search-field input{padding:12px 0}
+.ratio-pill{padding:6px 12px}
+footer{font-size:11px}
+.recent-balls .ball{font-size:11px}
+.draw-content .machine-wrap{min-height:260px}
+.draw-intro p{line-height:1.9}
+.draw-tip>span:first-child{font-size:15px}
+.sidebar-add{line-height:1.7}
+.sidebar-bottom{padding-top:25px}
+.draw-explanation p{margin-bottom:5px}
+.source-note{line-height:1.9}
+.frequency-grid{gap:0 28px}
+.stat-frequency{padding:17px 0}
+.frequency-line{gap:10px}
+.frequency-line>span{font-size:11px}
+.stat-tile:last-child b{font-size:24px}
+.stat-tile>div{flex-wrap:wrap}
+.stats-toolbar{line-height:1.8}
+.saved-card .eyebrow{font-size:10px}
+.saved-balls{flex-wrap:wrap}
+.saved-actions{gap:20px}
+.brand small{font-size:10px;white-space:nowrap}
+@media(min-width:1081px) and (max-width:1320px){.draw-card .draw-content{grid-template-columns:1.1fr 1fr;text-align:left;padding:24px 23px 12px;gap:8px;min-height:325px}.draw-card .draw-intro h2{font-size:24px;line-height:1.6}.draw-card .draw-intro .eyebrow{font-size:8px}.draw-card .draw-mode{margin-left:0;margin-top:20px;justify-content:flex-start}.draw-card .draw-mode button{font-size:11px;padding:8px}.draw-card .draw-tip{margin-left:0;justify-content:flex-start;font-size:11px;line-height:1.8}.draw-card .machine-wrap{height:300px}.draw-card .machine-wrap canvas{width:120%;max-width:none;height:300px}.draw-card .machine-caption{bottom:7px}}
+@media(max-width:375px){.number-slots{gap:7px}.number-slots .ball.empty,.number-slots .ball:not(.empty),.draw-page .number-slots .ball{width:34px;height:34px}.recent-balls{gap:6px}.recent-balls .ball,.latest-balls .ball{width:28px;height:28px;font-size:11px}.latest-balls{gap:7px}.saved-balls{gap:8px}.saved-balls .ball{width:33px;height:33px}.draw-mode button,.draw-page .draw-mode button{padding:9px 7px;font-size:11px}.topbar-right{font-size:9px!important}.page-heading h1{font-size:23px}}
+@media(min-width:1081px) and (max-width:1320px){.draw-content{grid-template-columns:1fr;min-height:0;text-align:center;padding:25px 25px 0}.draw-mode{margin:20px auto 0}.draw-tip{margin:12px auto 0;justify-content:center}.machine-wrap{height:275px}.machine-wrap canvas{width:330px;max-width:100%;height:290px}.machine-caption{bottom:10px}.draw-intro{padding-bottom:0}.draw-intro h2{font-size:27px}.draw-tip{max-width:100%}.insights-column .latest-panel{padding:26px 22px}.latest-round{margin-top:30px}.latest-balls{margin-top:24px;gap:7px;justify-content:center}.latest-footer{margin-top:28px}.hot-list{gap:18px;margin-top:25px}.hot-panel{padding-top:25px}.panel-link{margin-top:23px;padding:18px 0}.recent-grid{gap:14px}.recent-balls{gap:5px}.recent-balls .ball{width:27px;height:27px}.recent-label{font-size:9px}.recent-date{font-size:10px}.draw-page .draw-content{grid-template-columns:1fr 1fr;text-align:left}.draw-page .draw-tip{margin-left:0;justify-content:flex-start}.draw-page .draw-mode{margin-left:0}.draw-page .machine-wrap{height:auto}}
+@media(max-width:1080px){.latest-balls{gap:7px}.latest-balls .ball{width:29px;height:29px;font-size:11px}.latest-round{gap:10px;flex-wrap:wrap}.draw-content{padding-left:28px}.draw-intro h2{font-size:26px}.draw-intro p{font-size:14px}.draw-tip{font-size:11px}.draw-mode button{font-size:11px}.draw-mode{gap:2px}.latest-footer{font-size:11px}.recent-card{padding:20px}.recent-date{margin-left:8px}.recent-card-bottom{font-size:12px}.stats-summary .stat-tile b{font-size:24px}.stat-tile small{font-size:11px}.stat-even{font-size:22px!important}.frequency-grid{gap:0 22px}.stats-toolbar{font-size:12px}.source-note{font-size:12px}.bottom-note button{font-size:11px}}
+@media(min-width:601px) and (max-width:800px){.draw-content{grid-template-columns:1fr;text-align:center;padding:25px 24px 0}.draw-mode{margin-left:auto;margin-right:auto}.draw-tip{margin-left:auto;margin-right:auto;max-width:none;justify-content:center}.machine-wrap{height:290px}.machine-wrap canvas{width:330px;max-width:100%;height:300px}.machine-caption{bottom:10px}.insights-column{grid-template-columns:1fr}.latest-balls .ball{width:35px;height:35px;font-size:13px}.latest-balls{gap:12px;justify-content:flex-start}.saved-grid{grid-template-columns:1fr}.recent-card{grid-template-columns:1fr}.recent-balls{margin-top:20px;justify-content:flex-start}.recent-date{margin-left:auto}.draw-page .draw-content{grid-template-columns:1fr;text-align:center}.draw-page .draw-mode{margin-left:auto}.draw-page .draw-tip{margin-left:auto;justify-content:center}}
+@media(max-width:600px){nav a{font-size:10px}.page-heading p{font-size:14px;line-height:1.9}.page-heading h1{font-size:25px}.eyebrow,.draw-intro .eyebrow,.draw-page .draw-intro .eyebrow{font-size:10px;letter-spacing:1.4px}.draw-content,.draw-page .draw-content{grid-template-columns:1fr;padding:25px 20px 0;gap:0}.draw-intro p,.draw-page .draw-intro p{font-size:14px}.draw-mode button,.draw-page .draw-mode button{font-size:12px;padding:10px}.draw-tip,.draw-page .draw-tip{font-size:12px;max-width:280px;line-height:1.8}.machine-wrap{height:275px;margin-top:7px}.draw-status,.draw-page .draw-status{font-size:12px;line-height:1.8}.draw-card-top{padding:20px 20px 0}.draw-content .machine-wrap{min-height:0}.pill{font-size:10px}.sound-button{font-size:10px}.latest-balls{gap:9px}.latest-balls .ball{width:32px;height:32px;font-size:12px}.panel h2{font-size:15px}.panel-description,.latest-footer,.latest-round>span,.section-heading p,.panel-link,.hot-row>b,.recent-card-bottom,.source-note,.draw-explanation p,.empty-state p{font-size:12px}.hot-row .rank,.hot-row small{font-size:12px}.latest-footer{flex-wrap:nowrap}.text-link{font-size:12px}.section-heading h2{font-size:16px}.recent-card{padding:20px}.recent-card b{font-size:15px}.recent-date{margin-left:auto;font-size:12px}.recent-label{font-size:10px}.recent-balls{gap:9px}.recent-balls .ball{width:31px;height:31px;font-size:12px}.bottom-note b{font-size:13px;line-height:1.7}.bottom-note p{font-size:12px;max-width:245px}.bottom-note button{font-size:12px;bottom:15px}.bottom-note{padding:20px 17px 59px}.bottom-note>span{font-size:25px}.topbar-right{font-size:10px!important}.stats-toolbar>span{max-width:58%}.stats-toolbar{font-size:12px}.stats-toolbar label,.sort-label{font-size:12px}.stats-toolbar select,.sort-label select{font-size:12px;padding-right:28px}.stats-summary{grid-template-columns:1fr;gap:12px}.stat-tile{padding:20px}.stat-tile>span{font-size:13px}.stat-tile>div{margin-top:15px;gap:15px}.stat-tile .ball{width:39px;height:39px;font-size:16px}.stat-tile small{display:inline;font-size:12px;margin-left:5px}.stats-summary .stat-tile b{font-size:26px}.stat-tile:last-child{display:block;padding:20px}.stat-tile:last-child>div{margin-top:15px;justify-content:space-between;gap:10px}.stat-tile:last-child b{font-size:23px}.frequency-grid{gap:0 17px}.stat-frequency{gap:8px}.stat-frequency>.ball{width:28px;height:28px;font-size:11px}.frequency-line{gap:3px}.frequency-line b{font-size:13px}.frequency-line small{font-size:10px;margin-left:2px}.frequency-line>span{font-size:10px}.frequency-panel .section-heading h2{font-size:15px}.frequency-panel .section-heading p{font-size:12px}.frequency-panel{padding:22px 16px}.gentle-note{font-size:12px;line-height:1.9}.saved-card .eyebrow{font-size:10px}.saved-actions button{font-size:13px}.saved-card>p{font-size:12px}.empty-state h2{font-size:22px}.archive-meta p{font-size:12px}.archive-meta h2 span{font-size:14px}.archive-flower{font-size:65px}.table-toolbar{padding:20px 15px;gap:12px}.table-toolbar h2{font-size:14px}.search-field input{width:110px;font-size:13px}.search-field input::placeholder{font-size:12px}.page-heading>.primary-button{font-size:13px;padding:12px 15px}.form-footnote,form label small{font-size:12px}.form-row{gap:12px}form label{font-size:14px}form label small{display:block;margin:7px 0 0}dialog .muted{font-size:13px}.form-error{font-size:13px}footer{font-size:11px;line-height:1.9}.heading-flower{margin-left:8px}.number-slots{gap:9px}.number-slots .ball.empty,.number-slots .ball:not(.empty),.draw-page .number-slots .ball{width:40px;height:40px}.draw-explanation h2{font-size:18px}}
+
+@media(min-width:1081px) and (max-width:1320px){.draw-card .draw-content{grid-template-columns:1.1fr 1fr;text-align:left;padding:24px 23px 12px;gap:8px;min-height:325px}.draw-card .draw-intro h2{font-size:24px;line-height:1.6}.draw-card .draw-intro .eyebrow{font-size:8px}.draw-card .draw-mode{margin-left:0;margin-top:20px;justify-content:flex-start}.draw-card .draw-mode button{font-size:11px;padding:8px}.draw-card .draw-tip{margin-left:0;justify-content:flex-start;font-size:11px;line-height:1.8}.draw-card .machine-wrap{height:300px}.draw-card .machine-wrap canvas{width:120%;max-width:none;height:300px}.draw-card .machine-caption{bottom:7px}}
