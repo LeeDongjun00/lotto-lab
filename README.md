@@ -1,3 +1,6 @@
+<!-- s-mile:app-icon v1 -->
+<img src="./smile-app-icon.png" alt="앱 아이콘" width="72" height="72" />
+
 # 행운 연구소 🍀 Android
 
 로또 분석을 취미로 즐기는 사람을 위한 안드로이드 앱입니다. 추첨 화면과 실제 당첨 데이터를 APK에 포함하므로 PC 서버나 인터넷 연결 없이 실행됩니다. Java Activity와 Android WebView로 구성한 하이브리드 앱이며 Android 8.0 이상을 지원합니다. 기기의 Android System WebView는 최신 버전을 권장합니다.
